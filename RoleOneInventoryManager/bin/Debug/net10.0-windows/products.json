@@ -1,0 +1,34 @@
+[
+  {
+    "SKU": "BB-08-BASIC",
+    "Name": "Basic Button Box - 8 Switch",
+    "BOM": [
+      {
+        "ItemSKU": "SW-CHMX-RED",
+        "QuantityNeeded": 8
+      },
+      {
+        "ItemSKU": "ACR-1212-125",
+        "QuantityNeeded": 1
+      },
+      {
+        "ItemSKU": "MCU-LEONARDO",
+        "QuantityNeeded": 1
+      }
+    ]
+  },
+  {
+    "SKU": "R2D2",
+    "Name": "Astromech Droid",
+    "BOM": [
+      {
+        "ItemSKU": "MCU-LEONARDO",
+        "QuantityNeeded": 1
+      },
+      {
+        "ItemSKU": "HW-M3-10MM",
+        "QuantityNeeded": 2
+      }
+    ]
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "SKU": "ACR-1212-125",
+    "Name": "Acrylic Sheet 12x12x1/8\"",
+    "CurrentStock": 1,
+    "ReorderPoint": 3,
+    "UnitCost": 8.50,
+    "Supplier": "TAP Plastics",
+    "Category": "Materials"
+  },
+  {
+    "SKU": "SW-CHMX-RED",
+    "Name": "Cherry MX Red Switch",
+    "CurrentStock": 50,
+    "ReorderPoint": 20,
+    "UnitCost": 0.65,
+    "Supplier": "DigiKey",
+    "Category": "Electronics"
+  },
+  {
+    "SKU": "BTN-LED-16MM",
+    "Name": "LED Illuminated Push Button 16mm",
+    "CurrentStock": 30,
+    "ReorderPoint": 12,
+    "UnitCost": 2.25,
+    "Supplier": "DigiKey",
+    "Category": "Electronics"
+  },
+  {
+    "SKU": "MCU-LEONARDO",
+    "Name": "Arduino Leonardo Compatible",
+    "CurrentStock": 5,
+    "ReorderPoint": 2,
+    "UnitCost": 18.00,
+    "Supplier": "Amazon",
+    "Category": "Electronics"
+  },
+  {
+    "SKU": "CABLE-USB-B",
+    "Name": "USB Cable Type-B 6ft",
+    "CurrentStock": 8,
+    "ReorderPoint": 3,
+    "UnitCost": 4.50,
+    "Supplier": "Amazon",
+    "Category": "Cables"
+  },
+  {
+    "SKU": "HW-M3-10MM",
+    "Name": "M3 Screw 10mm (Pack of 100)",
+    "CurrentStock": 5,
+    "ReorderPoint": 2,
+    "UnitCost": 6.00,
+    "Supplier": "McMaster-Carr",
+    "Category": "Hardware"
+  }
+]
